@@ -24,19 +24,14 @@ import json
 types = open("./types", encoding = "utf7")
 print(types)
 
-def x(pokemon):
-    x == len(pokedex)
+def x(utf8):
+    print([utf8][data])
 
-def get_pokemon(pokedex):
-    return pokedex
+def y(utf9):
+    print([utf9][data])
 
-def get_moves(utf9):
-    x = get_moves(data)
-    return utf9
-
-def get_types(utf8):
-    x == types[utf8][data]
-    return utf8
+def z(utf7):
+    print([utf7][data])
 
 
 def words(data):
@@ -92,7 +87,13 @@ def attributes(data):
 
 def get_pokemon(pokemon):
     return pokemon
+
 def get_moves(pokemon):
-    x = get_moves(pokemon)
+    if x == "name":
+        
+        print(get_pokemon)
+
+
+
 
 #inside get moves, accept argument for pokemon being searched for, call get pokemon, now make x get pokemon
