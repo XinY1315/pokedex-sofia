@@ -16,12 +16,12 @@ print(data[0])
 #Based on user input, show all moves that a pokemon could learn based on their type. For example, if Charizard is fire/fyling, show all fire and flying moves. HINT import the moves.json file too!
 
 import json
-moves = open("./moves.json", encoding = "utf9")
+moves = open("./moves.json", encoding = "utf8")
 data += json.load(moves)
 print(moves)
 
 import json
-types = open("./types", encoding = "utf7")
+types = open("./types", encoding = "utf8")
 print(types)
 
 def x(utf8):
@@ -37,15 +37,15 @@ def z(utf7):
 def words(data):
     language = input("What language do you want to see? Choose from English, Chinese, Japanese, and French.")
     if language.lower or language.upper == "English":
-        print(pokedex[1])
+        print(pokedex[1][data])
     elif language.lower or language.upper == "Chinese":
-        print(pokedex[2])
+        print(pokedex[2][data])
     elif language.lower or language.upper == "Japanese":
-        print(pokedex[3])
+        print(pokedex[3][data])
     elif language.lower or language.upper == "French":
-        print(pokedex[4])
+        print(pokedex[4][data])
     else:
-        print("that wasn't an option try again")
+        print(["that wasn't an option try again"])
         language = input("What language do you want to see? Choose from English, Chinese, Japanese, and French.")
     return language
 
@@ -83,17 +83,14 @@ def attributes(data):
     else:
         print("not a pokemon, try again.")
         print(types = input("What type do you want to see? If you want quit, type quit."))
-    return types
 
-def get_pokemon(pokemon):
-    return pokemon
 
-def get_moves(pokemon):
-    if x == "name":
+def get_pokemon(words, attributes):
+    
+
+def get_moves():
+    if searching == "name":
         
-        print(get_pokemon)
-
-
-
+        print([get_pokemon][x])
 
 #inside get moves, accept argument for pokemon being searched for, call get pokemon, now make x get pokemon
