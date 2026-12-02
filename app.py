@@ -3,7 +3,7 @@ import json
 pokedex = open("./pokedex.json", encoding="utf8")
 ## create variable "data" that represents the enitre pokedex list
 data = json.load(pokedex)
-print(data[0])
+print(data)
 
 # Create a function that will take the data from the JSON file and you will iterate through the list of pokemon and print each pokemons name.
 
@@ -15,41 +15,15 @@ print(data[0])
 
 #Based on user input, show all moves that a pokemon could learn based on their type. For example, if Charizard is fire/fyling, show all fire and flying moves. HINT import the moves.json file too!
 
-import json
-moves = open("./moves.json", encoding = "utf8")
-data += json.load(moves)
-print(moves)
 
-import json
-types = open("./types", encoding = "utf8")
-print(types)
-
-def x(utf8):
-    print([utf8][data])
-
-def y(utf9):
-    print([utf9][data])
-
-def z(utf7):
-    print([utf7][data])
-
-
-def words(data):
+def words(language):
     language = input("What language do you want to see? Choose from English, Chinese, Japanese, and French.")
     if language.lower or language.upper == "English":
-        print(pokedex[1][data])
-    elif language.lower or language.upper == "Chinese":
-        print(pokedex[2][data])
-    elif language.lower or language.upper == "Japanese":
-        print(pokedex[3][data])
-    elif language.lower or language.upper == "French":
-        print(pokedex[4][data])
-    else:
-        print(["that wasn't an option try again"])
-        language = input("What language do you want to see? Choose from English, Chinese, Japanese, and French.")
-    return language
+        print()
+        print(pokedex)
+  
 
-def searching(n):
+""" def searching(n):
     start = input("What pokemon do you wanna see? Type a name to begin, type no to stop.")
     for pokemon in data(n):
         print(data[pokemon])
@@ -57,7 +31,7 @@ def searching(n):
             print("fairs")
         elif start == False[data]:
             print("Not a pokemon, try again")
-        elif start == [pokedex+x]:
+        elif start == [pokedex]:
             print([data[n]])
         else:
             start == data
@@ -84,13 +58,4 @@ def attributes(data):
         print("not a pokemon, try again.")
         print(types = input("What type do you want to see? If you want quit, type quit."))
 
-
-def get_pokemon(words, attributes):
-    
-
-def get_moves():
-    if searching == "name":
-        
-        print([get_pokemon][x])
-
-#inside get moves, accept argument for pokemon being searched for, call get pokemon, now make x get pokemon
+#inside get moves, accept argument for pokemon being searched for, call get pokemon, now make x get pokemon """
